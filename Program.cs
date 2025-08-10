@@ -23,10 +23,10 @@ namespace shape_area_calculator
                 float height = float.Parse(Console.ReadLine());
 
                 Console.WriteLine("Enter width :");
-                float width = float.Parse(Console.ReadLine()));
+                float width = float.Parse(Console.ReadLine());
 
                 result = height * width;
-                Console.WriteLine($"The area of the rectangle is: {result}" + );
+                Console.WriteLine($"The area of the rectangle is: {result}" );
             }
             else if (answer == "c")
             {
@@ -39,7 +39,7 @@ namespace shape_area_calculator
 
             }
             else
-            {:
+            {
                 Console.WriteLine("Envalid key please read upper instruction clearly to perfect output :  ");
             }
         }
